@@ -1,0 +1,8 @@
+{
+  // Alphabetical order please :)
+  "ui_defs": [
+    "ui/mike_ui/mike_screen.json",
+    "ui/mike_ui/Pages/mike_chat_list_screen.json",
+    "ui/mike_ui/Pages/mike_chat_view_screen.json"
+  ]
+}

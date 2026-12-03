@@ -1,0 +1,42 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Mike GPT(server)",
+    "description": "Mike is an ai intergrated into minecraft to follow you around, help, with tasks, keep company",
+    "min_engine_version": [1, 21, 0],
+    "uuid": "547682f1-875e-4f61-9f0c-da0ac271b970",
+    "version": [1, 0, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "982428d1-4e87-4c7b-95c7-c11bc68e9c70",
+      "version": [1, 0, 0]
+    },
+    {
+      "type": "script",
+      "entry": "scripts/main.js",
+      "language": "Javascript",
+      "uuid": "a01c633c-1131-4707-b93c-f126ccaf20e2",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "2.3.0-beta"
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": "2.1.0-beta"
+    },
+    {
+      "module_name": "@minecraft/server-net",
+      "version": "1.0.0-beta"
+    },
+    {
+      "uuid": "1b6aa426-e6cc-4454-a1cd-e3df2e387d95",
+      "version": [1, 0, 0]
+    }
+  ]
+}
